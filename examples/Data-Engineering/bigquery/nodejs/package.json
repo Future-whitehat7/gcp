@@ -1,5 +1,5 @@
 {
   "dependencies": {
-    "@google-cloud/bigquery": "^5.5.0"
+    "@google-cloud/bigquery": "^8.3.1"
   }
 }
