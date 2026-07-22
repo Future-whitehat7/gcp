@@ -6,6 +6,6 @@
   },
   "dependencies": {
     "@google-cloud/functions-framework": "^1.7.1",
-    "@google-cloud/workflows": "^1.1.0"
+    "@google-cloud/workflows": "^5.1.1"
   }
 }
