@@ -10,6 +10,6 @@
   "license": "ISC",
   "dependencies": {
     "firebase-admin": "^9.5.0",
-    "mocha": "^8.3.2"
+    "mocha": "^11.8.0"
   }
 }
